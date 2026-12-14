@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "Learn Python",
+        "due_date": "2026-12-20",
+        "done": false
+    },
+    {
+        "id": 2,
+        "title": "Complete internship project",
+        "due_date": "2026-12-22",
+        "done": false
+    },
+    {
+        "id": 3,
+        "title": "Complete python Project",
+        "due_date": "2026-12-20",
+        "done": false
+    }
+]
